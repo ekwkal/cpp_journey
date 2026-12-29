@@ -15,5 +15,6 @@ int main(){
     cout <<age <<"\n";
     cout <<weight <<"\n";
     
+    cout <<"-----------------\n";
     return 0;
 }
